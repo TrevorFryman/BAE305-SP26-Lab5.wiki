@@ -1,0 +1,101 @@
+# Laboratory 5: Let’s Switch: Transistors as Switches
+* Trevor Fryman
+* Cole Crumbaker
+
+# Introduction
+
+## Objective: Learn to use Diodes, LEDs, and transistors in a basic circuit
+# Materials
+* Resistors (2.2, 270, 1k ohms), one LED, Sliding Switch, electric motor, NTE 125 diode, a 1k Ohm trimmer potentiometer, and one TIP31C transistor.
+
+# Methods
+
+## Equipment 
+* Digital Multimeter
+* DC Power Supply
+* Breadboard
+
+## Task
+* Build several simple circuits using semiconductors.
+* Learn about the operation of a transistor.
+
+## Procedures
+### Part 1 - LED Driving Circuits
+1. Measure actual resistor values and record in Table 1.
+2. Build the circuit in Figure 3 and measure voltages at the test points
+<img width="336" height="217" alt="image" src="https://github.com/user-attachments/assets/15a7b5ef-a74f-4d9d-89c3-8d97cc62231e" />
+
+> Figure 3: Circuit one from the lab manual.
+
+3. Complete table 2, using the measured voltage value to calculate the current through R1 using Ohm's Law.
+> * Do not use the voltage drop across the drop LED in Ohm's Law (you must use a known resistance to calculate the current.
+> * Measure each point with respect to ground (T4).
+> * Calculate the Voltage Across Values (measured with respect to ground).
+> * T1 should be 5V but can vary slightly due to small voltage drops.
+
+4. Build the circuit in Figure 4 and measure the voltage at test points.
+<img width="276" height="277" alt="image" src="https://github.com/user-attachments/assets/2d12c8b8-7ef4-4895-a2b1-df1a722eb41e" />
+
+> Figure 4: Transistor Circuit from the lab manual.
+
+5. Complete Table 3.
+> * Do not use the voltage drop across the drop LED in Ohm's Law (you must use a known resistance to calculate the current.
+> * Measure each point with respect to ground (T4).
+> * Calculate the Voltage Across Values (measured with respect to ground).
+> * T1 should be 5V but can vary slightly due to small voltage drops.
+
+6. Build the circuit in Figure 5 and measure voltages at each test point.
+<img width="257" height="247" alt="image" src="https://github.com/user-attachments/assets/a0ae2dad-bd29-4292-8240-850bbd9f11a1" />
+
+> Figure 5: Transistor circuit to control an LED from the lab manual.
+
+7. Complete Table 4.
+> * Turn the LED to the lowest voltage level (Dim LED) and measure.
+> * Turn the LED to the highest voltage level (Bright LED) and measure.
+> * Pick two "midpoints" between Dim and Bright and measure.
+> * Calculate Voltage Across Values.
+> * Create four graphs (I-V curve-like showing I-B, I-C, Gain, and VCE vs CT6).
+
+### Part 2 - Motor Driving Circuit
+1. Build the circuit in Figure 6.
+<img width="277" height="241" alt="image" src="https://github.com/user-attachments/assets/31b2b1c6-3019-426d-bf68-e2400d171233" />
+
+> Figure 6: Motor-controlling circuit from lab manual.
+
+2. Measure voltages at each test point and calculate the currents through various components. Record results in Table 5.
+> * Take slow motor measurements at the lowest voltage level when the motor is barely starting to move.
+Take fast motor measurements at the lowest voltage level when the motor appears to reach full speed.
+ 
+# Results
+<img width="474" height="157" alt="image" src="https://github.com/user-attachments/assets/f7574999-91e6-4a87-8fa2-df9464448313" />
+
+> Table 1: Actual resistor values.
+
+<img width="739" height="372" alt="image" src="https://github.com/user-attachments/assets/15eb6ae6-78d9-45d4-b91d-4e1890429717" />
+
+> Table 2: Measurements in circuit with LED connected directly to Switch.
+
+<img width="738" height="456" alt="image" src="https://github.com/user-attachments/assets/b59f4399-4508-4719-9a5e-c23c0fadc0a9" />
+
+> Table 3: Measurements on a circuit with an LED connected through a Transistor.
+
+<img width="1265" height="430" alt="image" src="https://github.com/user-attachments/assets/832b54ce-32d3-4c2e-b6d1-a1a467034520" />
+
+> Table 4: Controlling an LED using a Transistor.
+
+<img width="1264" height="464" alt="image" src="https://github.com/user-attachments/assets/3af41cb7-9bf0-4443-9cac-535f8f84484b" />
+
+> Table 5: Controlling Motor and Current Speed using a Transistor.
+
+
+# Discussion
+### Discussion Questions:
+1. How does the current through the LED compare between circuits 1 and 2?
+>  
+2. The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region? 
+> 
+3. What is the voltage drop (VCE) across the transistor in Q1 when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
+>
+4. How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch can handle up to 200mA and 30V, could it support the motor directly or would the transistor switch be required?
+> 
+# Conclusion 
