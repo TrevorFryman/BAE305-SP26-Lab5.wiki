@@ -96,7 +96,7 @@ Take fast motor measurements at the lowest voltage level when the motor appears 
   When the circuit is on and running, we got a voltage VCE to be approximately .006 volts. This is an extremely low number, which can be expected when the transistor is fully saturated. The degree at which the voltage is might be a cause for concern, since it is reading almost nothing fir VCE. This may be an error in measuring the value or it could just prove how precise our transistors voltage is when it is fully saturated.
 
 3. What is the voltage drop (VCE) across the transistor in Q1 when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
->
+The voltage drop across the transistor (VCE) when the motor is in the Fast setting came out to be 0.126 volts, which is an acceptable, low number when gaging it based on a near fully saturated transistor. When comparing it to our LED circuit, we can see how 
 4. How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch can handle up to 200mA and 30V, could it support the motor directly or would the transistor switch be required?
 > 
 # Conclusion 
