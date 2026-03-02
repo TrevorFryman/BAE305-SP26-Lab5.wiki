@@ -104,6 +104,6 @@ The voltage drop across the transistor (VCE) when the motor is in the Fast setti
 
 4. How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch can handle up to 200mA and 30V, could it support the motor directly or would the transistor switch be required?
 
-In the fast setting, we found a current of 0.805 mA through the motor. When comparing that to the  
+In the fast setting, we found a current of 0.805 mA through the motor. When comparing that to the 8.02 mA of current through the LED, we can see that it is different by about a factor of 10. It is hard to tell if this value was input slightly incorrectly of if that is an actual correlation, but the current through the motor is much smaller than the current through the LED. Seeing as how small these current values are, the switch should be the only thing necessary to support the motor as long as their is enough resistance so it doesn't burn out. Having the transistor would still be useful if other things in the circuit are in need of a lot of current, but if it is just a single switch and motor it shouldn't need it.
 > 
 # Conclusion 
