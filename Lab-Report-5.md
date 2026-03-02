@@ -3,7 +3,7 @@
 * Cole Crumbaker
 
 # Introduction
-
+The goal of this lab is to gain a better understanding of the transistor, potentiometer, and LED by seeing how they effect different circuits. We will be using a multimeter, Ohm's law, and Kirchhoff's voltage and current law to measure the values in different pieces and components of the desired circuits. We will also be seeing how some of the components react with a BJT motor, comparing different speeds to different settings. 
 ## Objective: Learn to use Diodes, LEDs, and transistors in a basic circuit
 # Materials
 * Resistors (2.2, 270, 1k ohms), one LED, Sliding Switch, electric motor, NTE 125 diode, a 1k Ohm trimmer potentiometer, and one TIP31C transistor.
