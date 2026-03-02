@@ -65,11 +65,6 @@ The goal of this lab is to gain a better understanding of the transistor, potent
 2. Measure voltages at each test point and calculate the currents through various components. Record results in Table 5.
 > * Take slow motor measurements at the lowest voltage level when the motor is barely starting to move.
 Take fast motor measurements at the lowest voltage level when the motor appears to reach full speed.
- 
-
-<img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/d7247356-0426-49f5-ab71-704e265bb894" />
-
-> Figure 7: Motor-controlling circuit final build.
 
 # Results
 <img width="474" height="157" alt="image" src="https://github.com/user-attachments/assets/f7574999-91e6-4a87-8fa2-df9464448313" />
@@ -92,6 +87,9 @@ Take fast motor measurements at the lowest voltage level when the motor appears 
 
 > Table 5: Controlling Motor and Current Speed using a Transistor.
 
+<img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/d7247356-0426-49f5-ab71-704e265bb894" />
+
+> Figure 7: Motor-controlling circuit final build
 
 # Discussion
 ### Discussion Questions:
