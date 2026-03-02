@@ -91,9 +91,9 @@ Take fast motor measurements at the lowest voltage level when the motor appears 
 # Discussion
 ### Discussion Questions:
 1. How does the current through the LED compare between circuits 1 and 2?
->  The current through the LED of circuit one and circuit 2 should be the same, if not a slightly small drop in current due to the resistance. The current through the LED does not change since it is in series to both ground in the first circuit and then the transistor into ground to the second circuit. The series connection between the two components is what allows this so happen. If they were to be in parallel, then the outcome would be much different.
+  The current through the LED of circuit one and circuit 2 should be the same, if not a slightly small drop in current due to the resistance. The current through the LED does not change since it is in series to both ground in the first circuit and then the transistor into ground to the second circuit. The series connection between the two components is what allows this so happen. If they were to be in parallel, then the outcome would be much different.
 2. The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region? 
-> 
+ When the circuit is on and running, we got a voltage VCE to be approximately .006 volts. This is an extremely low number, which can be expected when the transistor is fully saturated. The degree at which the voltage is might be a cause for concern, since it is reading almost nothing fir VCE. This may be an error in measuring the value or it could just prove how precise our transistors voltage is when it is fully saturated.
 3. What is the voltage drop (VCE) across the transistor in Q1 when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
 >
 4. How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch can handle up to 200mA and 30V, could it support the motor directly or would the transistor switch be required?
