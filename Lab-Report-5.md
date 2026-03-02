@@ -91,7 +91,7 @@ Take fast motor measurements at the lowest voltage level when the motor appears 
 # Discussion
 ### Discussion Questions:
 1. How does the current through the LED compare between circuits 1 and 2?
->  
+>  The current through the LED of circuit one and circuit 2 should be the same, if not a slightly small drop in current due to the resistance. The current through the LED does not change since it is in series to both ground in the first circuit and then the transistor into ground to the second circuit. The series connection between the two components is what allows this so happen. If they were to be in parallel, then the outcome would be much different.
 2. The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region? 
 > 
 3. What is the voltage drop (VCE) across the transistor in Q1 when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
