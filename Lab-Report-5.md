@@ -67,7 +67,7 @@ The goal of this lab is to gain a better understanding of the transistor, potent
 Take fast motor measurements at the lowest voltage level when the motor appears to reach full speed.
  
 
-<img width="897" height="1095" alt="image" src="https://github.com/user-attachments/assets/d7247356-0426-49f5-ab71-704e265bb894" />
+<img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/d7247356-0426-49f5-ab71-704e265bb894" />
 
 > Figure 7: Motor-controlling circuit final build.
 
