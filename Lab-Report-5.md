@@ -91,6 +91,26 @@ Take fast motor measurements at the lowest voltage level when the motor appears 
 
 > Figure 7: Motor-controlling circuit final build
 
+
+In the lab, we were also tasked with creating four separate graphs showing the relationship between the voltage through T6 and four other points. Below are the generated graphs in excel.
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/3ecbb411-8e2f-492d-9f14-35d735e9ca3f" />
+
+> Graph 1: I-C vs T6
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/a855d485-b783-4096-82ce-fdc928880df9" />
+
+> Graph 2: I-B vs T6
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/565e97f7-687b-479b-af85-f5a218b65f9a" />
+
+> Graph 3: I-Gain vs T6
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/ab0fcb0e-2d81-4d2c-b358-657ed467017c" />
+
+> Graph 4: V-CE vs T6
+
+
 # Discussion
 ### Discussion Questions:
 1. How does the current through the LED compare between circuits 1 and 2?
