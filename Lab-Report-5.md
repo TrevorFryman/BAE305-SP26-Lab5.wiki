@@ -83,32 +83,49 @@ Take fast motor measurements at the lowest voltage level when the motor appears 
 
 > Table 4: Controlling an LED using a Transistor.
 
+In the lab, we were also tasked with creating four separate graphs showing the relationship between the voltage through T6 and four other points for the table 4 values. Below are the generated graphs in excel.
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/3ecbb411-8e2f-492d-9f14-35d735e9ca3f" />
+
+> Graph 1: I-C vs T6 For Table 4
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/a855d485-b783-4096-82ce-fdc928880df9" />
+
+> Graph 2: I-B vs T6 For Table 4
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/565e97f7-687b-479b-af85-f5a218b65f9a" />
+
+> Graph 3: I-Gain vs T6 For Table 4
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/ab0fcb0e-2d81-4d2c-b358-657ed467017c" />
+
+> Graph 4: V-CE vs T6 For Table 4
+
 <img width="1264" height="464" alt="image" src="https://github.com/user-attachments/assets/3af41cb7-9bf0-4443-9cac-535f8f84484b" />
 
 > Table 5: Controlling Motor and Current Speed using a Transistor.
 
+We were also tasked with generating similar graphs as previously mentioned for table 4 with the values found in table 5. Below are the graphs generated using excel.
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/6108f5b3-5c6a-4421-be14-34aff98f536f" />
+
+> Graph 5: I-C vs T6 For Table 5
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/27fd14fe-b6b9-4aeb-81d8-44872ecf2740" />
+
+Graph 6: I-B vs T6 For Table 5
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/b5d2931c-9fe8-4c2e-9d21-3b7dc7e201b3" />
+
+Graph 7: I-Gain vs T6 For Table 5
+
+<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/cd826f9f-6a49-4202-b8ed-b8d768dd8c89" />
+
+Graph 8: V-CE vs T6 for Table 5
+
 <img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/d7247356-0426-49f5-ab71-704e265bb894" />
 
 > Figure 7: Motor-controlling circuit final build
-
-
-In the lab, we were also tasked with creating four separate graphs showing the relationship between the voltage through T6 and four other points. Below are the generated graphs in excel.
-
-<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/3ecbb411-8e2f-492d-9f14-35d735e9ca3f" />
-
-> Graph 1: I-C vs T6
-
-<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/a855d485-b783-4096-82ce-fdc928880df9" />
-
-> Graph 2: I-B vs T6
-
-<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/565e97f7-687b-479b-af85-f5a218b65f9a" />
-
-> Graph 3: I-Gain vs T6
-
-<img width="600" height="356" alt="image" src="https://github.com/user-attachments/assets/ab0fcb0e-2d81-4d2c-b358-657ed467017c" />
-
-> Graph 4: V-CE vs T6
 
 
 # Discussion
